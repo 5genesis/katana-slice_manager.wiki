@@ -1,1 +1,2 @@
-Welcome to the katana-slice_manager wiki!
+# Katana Wiki Home
+## Welcome to Katana Slice Manager v2.0.0 Wiki
